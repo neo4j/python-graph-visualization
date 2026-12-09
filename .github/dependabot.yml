@@ -25,8 +25,10 @@ updates:
     schedule:
       interval: "weekly"
     cooldown:
-      default-day: 3
-      enabled: true
+      default-days: 3
+    ignore:
+      # NDL peer-pins @tanstack/react-table to exactly 8.21.3; drop when NDL supports v9
+      - dependency-name: "@tanstack/react-table"
     groups:
       js-patch-and-minor:
         update-types:
@@ -40,8 +42,7 @@ updates:
     schedule:
       interval: "weekly"
     cooldown:
-      default-day: 3
-      enabled: true
+      default-days: 3
     groups:
       github-actions-patch-and-minor:
         update-types:
