@@ -135,6 +135,12 @@ marimo-edit:
     set -e
     cd {{py_dir}} && uv run marimo edit {{root_dir}}/examples/marimo-example.py
 
+# open the example notebooks in JupyterLab in your browser (Ctrl-C to stop the server)
+jupyter:
+    #!/usr/bin/env bash
+    set -e
+    cd {{py_dir}} && uv run --group dev --group notebook jupyter lab {{root_dir}}/examples
+
 ref-docs:
     ./scripts/render_antora_docs.sh
 
